@@ -1,0 +1,27 @@
+.projects-container {
+  padding: 1rem;
+  text-align: center;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  justify-content: center;
+}
+.main-content {
+  padding-top: 90px; /* Adjust to match Navbar height */
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+@media screen and (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
